@@ -50,3 +50,6 @@ Currently working on this one.
         "content": messages
     }
 ```
+## References
+
+Anna Strahl, Dataquest. “Build an LLM Gateway in Python | Connect OpenAI and Anthropic with One Function.” YouTube, 24 Apr. 2026, [www.youtube.com/watch?v=yc4oDNKEfQQ](www.youtube.com/watch?v=yc4oDNKEfQQ). Accessed 30 June 2026.
